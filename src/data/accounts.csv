@@ -1,0 +1,3 @@
+Type,AccountNo,Name,Phone,Branch,Balance,LoanLimit,AmountDue
+Savings,AMB-10011,ISRAT,01998472518,Uttara,1000.0,0,0
+Loan,AMB-11111,ZIAULHAQUE,01811148118,Pallabi,2200.0,500.0,200.0
